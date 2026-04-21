@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Virtualenv (each machine recreates its own against local Python)
+venv/
+.venv/
+
+# py2app build artefacts
+build/
+dist/
+
+# macOS
+.DS_Store
